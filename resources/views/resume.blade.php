@@ -8,18 +8,18 @@
 
     $coreTechnologies = ['Laravel', 'PHP', 'React.js', 'React Native', 'Expo', 'MySQL'];
 
-    $otherTechnologies = ['JavaScript', 'SQL', 'Vue.js', 'REST API design', 'API integration', 'Application security', 'Git', 'Docker', 'Agile', 'Code review', 'WebSockets', 'Webhooks', 'Reverb', 'Claude Code', 'Cursor'];
+    $otherTechnologies = ['JavaScript', 'SQL', 'Vue.js', 'REST API design', 'API integration', 'OCR data extraction', 'Application security', 'Git', 'Docker', 'Agile', 'Code review', 'WebSockets', 'Webhooks', 'Reverb', 'Claude Code', 'Cursor'];
 
     $experiences = [
         [
             'company' => 'Bell-Kenz Pharma, Inc.',
             'role' => 'Full Stack Developer',
             'period' => 'Apr 2024 - Present',
-            'summary' => 'Develop full-stack mobile and web applications using Laravel, PHP, React Native, Expo, and MySQL to support internal business operations.',
+            'summary' => 'Develop full-stack mobile and web applications using Laravel, PHP, React Native, Expo, and MySQL, including AI and OCR-powered features, to support internal business operations.',
             'highlights' => [
                 'Manage the end-to-end mobile application development lifecycle, from ideation and architecture design through deployment and post-release support.',
                 'Built an AI-powered conversational reporting system on the Claude API, allowing users to submit reports through natural dialogue with automatic data capture and sensitive-data masking.',
-                'Implemented an OCR feature that lets physicians upload a photo of a report and automatically extracts its details into masked and coded text.',
+                'Implemented an OCR feature that lets physicians upload a photo of a report and automatically extracts its details into masked, coded text, reducing manual data entry while protecting sensitive information.',
                 'Developed a gamified reporting application for physicians, applying game-like UI mechanics to improve engagement and reporting consistency.',
                 'Built a real-time chat application for internal team communication and a CRM mobile application to streamline client relationship management.',
                 'Developed a centralized data management system consolidating records across departments.',
@@ -114,7 +114,7 @@
                     </h1>
                     <p class="mt-[13px] text-[24px] font-medium text-[#6ac548]">{{ __('Full Stack Developer') }}</p>
                     <p class="mt-[14px] max-w-[783px] text-[18px] font-medium text-[#aaa]">
-                        Full stack developer with 6+ years of experience building web and mobile applications end-to-end, using Laravel and PHP on the back end and React Native, Expo, and React.js on the front. Experienced in owning the complete development lifecycle from architecture through deployment and post-release support, including AI-powered features built on the Claude API. Background spans internal enterprise systems and client-facing products for international clients.
+                        Full stack developer with 6+ years of experience building web and mobile applications end-to-end, using Laravel and PHP on the back end and React Native, Expo, and React.js on the front. Experienced in owning the complete development lifecycle from architecture through deployment and post-release support, including AI-powered features built on the Claude API and OCR-based data extraction. Background spans internal enterprise systems and client-facing products for international clients.
                     </p>
 
                     <hr class="mt-[24px] border-[#aaa]/40 lg:-ml-[76px]">

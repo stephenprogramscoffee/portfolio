@@ -34,7 +34,7 @@ class ResumePageTest extends TestCase
         $response = $this->get(route('resume'));
 
         $response->assertSeeInOrder(['Core Technologies', 'Laravel', 'PHP', 'React.js', 'React Native', 'Expo', 'MySQL']);
-        $response->assertSeeInOrder(['Others', 'JavaScript', 'SQL', 'Vue.js', 'REST API design', 'API integration', 'Application security', 'Git', 'Docker', 'Agile', 'Code review', 'WebSockets', 'Webhooks', 'Reverb', 'Claude Code', 'Cursor']);
+        $response->assertSeeInOrder(['Others', 'JavaScript', 'SQL', 'Vue.js', 'REST API design', 'API integration', 'OCR data extraction', 'Application security', 'Git', 'Docker', 'Agile', 'Code review', 'WebSockets', 'Webhooks', 'Reverb', 'Claude Code', 'Cursor']);
     }
 
     public function test_resume_page_lists_experiences_and_education_in_order(): void
@@ -44,8 +44,10 @@ class ResumePageTest extends TestCase
         $response->assertSeeInOrder([
             'Experiences',
             'Full Stack Developer', 'Bell-Kenz Pharma, Inc.', 'Apr 2024 - Present',
+            'including AI and OCR-powered features, to support internal business operations.',
             'Built an AI-powered conversational reporting system on the Claude API',
             'Implemented an OCR feature that lets physicians upload a photo of a report',
+            'reducing manual data entry while protecting sensitive information.',
             'Software Developer', 'Xchanged Inc.', 'Feb 2020 - Apr 2024',
             'Converted a React Native mobile application to native iOS using SwiftUI.',
             'Web Developer (Internship / OJT)', 'Philippine Commission on Women', 'Apr 2018 - May 2018',
@@ -59,6 +61,7 @@ class ResumePageTest extends TestCase
         $response = $this->get(route('resume'));
 
         $response->assertSee('Full stack developer with 6+ years of experience building web and mobile applications end-to-end');
+        $response->assertSee('including AI-powered features built on the Claude API and OCR-based data extraction.');
         $response->assertSee('Background spans internal enterprise systems and client-facing products for international clients.');
     }
 

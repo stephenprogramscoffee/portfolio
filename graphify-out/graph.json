@@ -797,7 +797,7 @@
       "file_type": "code",
       "norm_label": ".test_every_referenced_landing_asset_exists()",
       "source_file": "tests/Feature/ResumePageTest.php",
-      "source_location": "L73"
+      "source_location": "L76"
     },
     {
       "id": "tests_feature_resumepagetest_resumepagetest_test_resume_page_does_not_expose_references",
@@ -809,7 +809,7 @@
       "file_type": "code",
       "norm_label": ".test_resume_page_does_not_expose_references()",
       "source_file": "tests/Feature/ResumePageTest.php",
-      "source_location": "L65"
+      "source_location": "L68"
     },
     {
       "id": "tests_feature_resumepagetest_resumepagetest_test_resume_page_links_back_home_and_to_pdf_download",
@@ -869,7 +869,7 @@
       "file_type": "code",
       "norm_label": ".test_resume_page_shows_professional_summary()",
       "source_file": "tests/Feature/ResumePageTest.php",
-      "source_location": "L57"
+      "source_location": "L59"
     },
     {
       "id": "database_factories_userfactory_closure_1",
@@ -17425,7 +17425,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "tests/Feature/ResumePageTest.php",
-      "source_location": "L57",
+      "source_location": "L59",
       "weight": 1.0
     },
     {
@@ -17436,7 +17436,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "tests/Feature/ResumePageTest.php",
-      "source_location": "L65",
+      "source_location": "L68",
       "weight": 1.0
     },
     {
@@ -17447,7 +17447,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "tests/Feature/ResumePageTest.php",
-      "source_location": "L73",
+      "source_location": "L76",
       "weight": 1.0
     },
     {
@@ -21226,5 +21226,5 @@
       "source_file": ".cursor/skills/laravel-best-practices/rules/events-notifications.md"
     }
   ],
-  "built_at_commit": "36fb3ad711f142c765194af6b174cd324d56c880"
+  "built_at_commit": "a25a556c11505838eda8cec7450d1f56dc850258"
 }
