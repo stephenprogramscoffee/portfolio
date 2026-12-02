@@ -34,7 +34,7 @@ class ResumePageTest extends TestCase
         $response = $this->get(route('resume'));
 
         $response->assertSeeInOrder(['Core Technologies', 'Laravel', 'PHP', 'React.js', 'React Native', 'Expo', 'MySQL']);
-        $response->assertSeeInOrder(['Others', 'JavaScript', 'SQL', 'Vue.js', 'Docker', 'Git', 'Reverb', 'WebSockets', 'Webhooks', 'REST API design', 'Claude Code', 'Cursor']);
+        $response->assertSeeInOrder(['Others', 'JavaScript', 'SQL', 'Vue.js', 'REST API design', 'API integration', 'Application security', 'Git', 'Docker', 'Agile', 'Code review', 'WebSockets', 'Webhooks', 'Reverb', 'Claude Code', 'Cursor']);
     }
 
     public function test_resume_page_lists_experiences_and_education_in_order(): void
@@ -43,14 +43,23 @@ class ResumePageTest extends TestCase
 
         $response->assertSeeInOrder([
             'Experiences',
-            'Bell-Kenz Pharma, Inc.', 'Mid-Level Full Stack Developer', 'Apr 2024 - Present',
+            'Full Stack Developer', 'Bell-Kenz Pharma, Inc.', 'Apr 2024 - Present',
             'Built an AI-powered conversational reporting system on the Claude API',
-            'Xchanged Inc.', 'Software Developer', 'Feb 2020 - Apr 2024',
+            'Implemented an OCR feature that lets physicians upload a photo of a report',
+            'Software Developer', 'Xchanged Inc.', 'Feb 2020 - Apr 2024',
             'Converted a React Native mobile application to native iOS using SwiftUI.',
-            'Philippine Commission on Women', 'Web Developer (Internship / OJT)', 'Apr 2018 - May 2018',
+            'Web Developer (Internship / OJT)', 'Philippine Commission on Women', 'Apr 2018 - May 2018',
             'Education',
             'Bachelor of Science in Computer Science', 'STI College', 'Graduated 2019',
         ]);
+    }
+
+    public function test_resume_page_shows_professional_summary(): void
+    {
+        $response = $this->get(route('resume'));
+
+        $response->assertSee('Full stack developer with 6+ years of experience building web and mobile applications end-to-end');
+        $response->assertSee('Background spans internal enterprise systems and client-facing products for international clients.');
     }
 
     public function test_resume_page_does_not_expose_references(): void

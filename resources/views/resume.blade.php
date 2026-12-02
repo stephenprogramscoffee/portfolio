@@ -8,7 +8,7 @@
 
     $coreTechnologies = ['Laravel', 'PHP', 'React.js', 'React Native', 'Expo', 'MySQL'];
 
-    $otherTechnologies = ['JavaScript', 'SQL', 'Vue.js', 'Docker', 'Git', 'Reverb', 'WebSockets', 'Webhooks', 'REST API design', 'Claude Code', 'Cursor'];
+    $otherTechnologies = ['JavaScript', 'SQL', 'Vue.js', 'REST API design', 'API integration', 'Application security', 'Git', 'Docker', 'Agile', 'Code review', 'WebSockets', 'Webhooks', 'Reverb', 'Claude Code', 'Cursor'];
 
     $experiences = [
         [
@@ -17,11 +17,14 @@
             'period' => 'Apr 2024 - Present',
             'summary' => 'Develop full-stack mobile and web applications using Laravel, PHP, React Native, Expo, and MySQL to support internal business operations.',
             'highlights' => [
-                'Built an AI-powered conversational reporting system on the Claude API, with automatic data capture and sensitive-data masking.',
-                'Developed a gamified reporting application for physicians, applying game-like UI mechanics to improve engagement and consistency.',
-                'Built a real-time chat application for internal team communication and a CRM mobile application for client relationship management.',
+                'Manage the end-to-end mobile application development lifecycle, from ideation and architecture design through deployment and post-release support.',
+                'Built an AI-powered conversational reporting system on the Claude API, allowing users to submit reports through natural dialogue with automatic data capture and sensitive-data masking.',
+                'Implemented an OCR feature that lets physicians upload a photo of a report and automatically extracts its details into masked and coded text.',
+                'Developed a gamified reporting application for physicians, applying game-like UI mechanics to improve engagement and reporting consistency.',
+                'Built a real-time chat application for internal team communication and a CRM mobile application to streamline client relationship management.',
                 'Developed a centralized data management system consolidating records across departments.',
-                'Managed the end-to-end mobile development lifecycle, from architecture design through deployment and post-release support.',
+                'Partner with QA, business analysts, and process owners to gather requirements and validate solutions throughout the SDLC.',
+                'Work in an Agile environment, participating in sprint planning, daily stand-ups, and retrospectives to support iterative delivery.',
                 'Use agentic AI tooling (Claude Code, Cursor) to accelerate delivery, paired with code review and testing discipline.',
             ],
         ],
@@ -29,13 +32,14 @@
             'company' => 'Xchanged Inc.',
             'role' => 'Software Developer',
             'period' => 'Feb 2020 - Apr 2024',
-            'summary' => 'Delivered production systems for Guam-based and Singapore-based clients across remittance processing, resort management, ordering, and patient medical records.',
+            'summary' => 'Delivered production systems for Guam-based and Singapore-based clients across four domains: remittance processing, resort management, ordering, and patient medical records.',
             'highlights' => [
                 'Developed and maintained back-end and front-end applications using Laravel, PHP, React Native, and Vue.js.',
-                'Designed and built REST APIs and integrated third-party APIs across web and mobile platforms.',
-                'Hardened application security with gate authorization, middleware policies, and Eloquent query parameterization.',
+                'Designed and built REST APIs for front-end applications and integrated third-party APIs across web and mobile platforms.',
+                'Hardened application security by implementing gate authorization, middleware policies, and Eloquent query parameterization.',
                 'Converted a React Native mobile application to native iOS using SwiftUI.',
-                'Applied scalability, security, and performance improvements; performed code reviews and contributed to technology selection discussions.',
+                'Applied scalability, security, and performance improvements to future-proof existing applications.',
+                'Performed code reviews and contributed suggestions during team presentations and technology selection discussions.',
             ],
         ],
         [
@@ -110,7 +114,7 @@
                     </h1>
                     <p class="mt-[13px] text-[24px] font-medium text-[#6ac548]">{{ __('Full Stack Developer') }}</p>
                     <p class="mt-[14px] max-w-[783px] text-[18px] font-medium text-[#aaa]">
-                        Full stack developer with 6+ years building web and mobile applications end-to-end with Laravel, React Native, and React.js, including AI-powered features built on the Claude API.
+                        Full stack developer with 6+ years of experience building web and mobile applications end-to-end, using Laravel and PHP on the back end and React Native, Expo, and React.js on the front. Experienced in owning the complete development lifecycle from architecture through deployment and post-release support, including AI-powered features built on the Claude API. Background spans internal enterprise systems and client-facing products for international clients.
                     </p>
 
                     <hr class="mt-[24px] border-[#aaa]/40 lg:-ml-[76px]">

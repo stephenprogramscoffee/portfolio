@@ -1,17 +1,17 @@
-# Graph Report - portfolio-web  (2026-10-06)
+# Graph Report - portfolio-web  (2026-12-02)
 
 ## Corpus Check
-- 178 files · ~191,658 words
+- 178 files · ~191,906 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 23 file(s) not represented in the graph (top: (none) 18, .graphify-bak 1, .example 1)
 
 ## Summary
-- 849 nodes · 903 edges · 128 communities (53 shown, 75 thin omitted)
+- 851 nodes · 905 edges · 128 communities (53 shown, 75 thin omitted)
 - Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 57 edges (avg confidence: 0.83)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `6cbd8128`
+- Built from commit: `36fb3ad7`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -49,7 +49,7 @@
 - Architecture Best Practices
 - Architecture Best Practices
 - Security Best Practices
-- TestCase
+- Illuminate\Foundation\Testing\RefreshDatabase
 - Flux UI Development
 - Queue & Job Best Practices
 - Advanced Query Patterns
@@ -102,7 +102,7 @@
 - Role: Prompt Engineer
 - Configuration Best Practices
 - Role: Planner
-- Illuminate\Foundation\Testing\RefreshDatabase
+- TestCase
 - AuthenticationTest
 - DatabaseSeeder.php
 - ResumePageTest
@@ -115,8 +115,8 @@
 4. `Laravel Best Practices Skill` - 21 edges
 5. `Quick Reference` - 20 edges
 6. `graphify skill (/graphify)` - 15 edges
-7. `Pin footer to page bottom; vertically center hero text` - 12 edges
-8. `ExampleTest` - 11 edges
+7. `ExampleTest` - 12 edges
+8. `Pin footer to page bottom; vertically center hero text` - 12 edges
 9. `Architecture Best Practices` - 11 edges
 10. `Security Best Practices` - 11 edges
 
@@ -356,24 +356,24 @@ Nodes (5): Configuration Best Practices, `env()` Only in Config Files, Use `App:
 Cohesion: 0.40
 Nodes (4): Plan file template, Role: Planner, Rules, Steps
 
-### Community 122 - "Illuminate\Foundation\Testing\RefreshDatabase"
-Cohesion: 0.18
-Nodes (3): RegistrationTest, PasswordUpdateTest, ExampleTest
+### Community 122 - "TestCase"
+Cohesion: 0.19
+Nodes (3): RegistrationTest, PasswordUpdateTest, TestCase
 
 ## Knowledge Gaps
 - **336 isolated node(s):** `wsl.exe`, `wsl.exe`, `$schema`, `name`, `type` (+331 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 537 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 539 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **75 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `User` connect `User` to `TestCase`, `Eloquent Best Practices`, `PasswordResetTest.php`, `EmailVerificationTest.php`, `Conventions & Style`, `Illuminate\Foundation\Testing\RefreshDatabase`, `AuthenticationTest`, `DatabaseSeeder.php`?**
-  _High betweenness centrality (0.028) - this node is a cross-community bridge._
+- **Why does `User` connect `User` to `Illuminate\Foundation\Testing\RefreshDatabase`, `Eloquent Best Practices`, `PasswordResetTest.php`, `EmailVerificationTest.php`, `Conventions & Style`, `TestCase`, `AuthenticationTest`, `DatabaseSeeder.php`?**
+  _High betweenness centrality (0.029) - this node is a cross-community bridge._
 - **Why does `Laravel Best Practices Skill` connect `Laravel Best Practices Skill` to `Flux UI Development Skill`, `Caching Best Practices`, `Eloquent Best Practices`, `Database Performance Best Practices`, `Error Handling Best Practices`, `Architecture Best Practices`, `Advanced Query Patterns`, `Routing & Controllers Best Practices`, `Events & Notifications Best Practices`, `Queue & Job Best Practices`, `Security Best Practices`?**
-  _High betweenness centrality (0.013) - this node is a cross-community bridge._
+  _High betweenness centrality (0.012) - this node is a cross-community bridge._
 - **Why does `Quick Reference` connect `Quick Reference` to `Eloquent Best Practices`?**
-  _High betweenness centrality (0.010) - this node is a cross-community bridge._
+  _High betweenness centrality (0.011) - this node is a cross-community bridge._
 - **What connects `wsl.exe`, `wsl.exe`, `$schema` to the rest of the system?**
   _336 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `composer.json` be split into smaller, more focused modules?**

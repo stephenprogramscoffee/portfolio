@@ -229,7 +229,7 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 122,
-      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "community_name": "TestCase",
       "file_type": "code",
       "norm_label": "registrationtest",
       "source_file": "tests/Feature/Auth/RegistrationTest.php",
@@ -242,24 +242,24 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 122,
-      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "community_name": "TestCase",
       "file_type": "code",
       "norm_label": "passwordupdatetest",
       "source_file": "tests/Feature/Settings/PasswordUpdateTest.php",
       "source_location": "L11"
     },
     {
-      "id": "tests_unit_exampletest_exampletest",
-      "label": "ExampleTest",
+      "id": "tests_testcase_testcase",
+      "label": "TestCase",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
       "community": 122,
-      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "community_name": "TestCase",
       "file_type": "code",
-      "norm_label": "exampletest",
-      "source_file": "tests/Unit/ExampleTest.php",
-      "source_location": "L8"
+      "norm_label": "testcase",
+      "source_file": "tests/TestCase.php",
+      "source_location": "L7"
     },
     {
       "id": "tests_feature_auth_authenticationtest_authenticationtest",
@@ -346,24 +346,24 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 33,
-      "community_name": "TestCase",
+      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
       "file_type": "code",
       "norm_label": "dashboardtest",
       "source_file": "tests/Feature/DashboardTest.php",
       "source_location": "L9"
     },
     {
-      "id": "tests_testcase_testcase",
-      "label": "TestCase",
+      "id": "tests_unit_exampletest_exampletest",
+      "label": "ExampleTest",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
       "community": 33,
-      "community_name": "TestCase",
+      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
       "file_type": "code",
-      "norm_label": "testcase",
-      "source_file": "tests/TestCase.php",
-      "source_location": "L7"
+      "norm_label": "exampletest",
+      "source_file": "tests/Unit/ExampleTest.php",
+      "source_location": "L8"
     },
     {
       "id": "app_livewire_actions_logout_logout",
@@ -685,7 +685,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 122,
-      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "community_name": "TestCase",
       "file_type": "code",
       "norm_label": ".test_new_users_can_register()",
       "source_file": "tests/Feature/Auth/RegistrationTest.php",
@@ -697,7 +697,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 122,
-      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "community_name": "TestCase",
       "file_type": "code",
       "norm_label": ".test_registration_screen_can_be_rendered()",
       "source_file": "tests/Feature/Auth/RegistrationTest.php",
@@ -709,7 +709,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 122,
-      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "community_name": "TestCase",
       "file_type": "code",
       "norm_label": ".test_correct_password_must_be_provided_to_update_password()",
       "source_file": "tests/Feature/Settings/PasswordUpdateTest.php",
@@ -721,23 +721,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 122,
-      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "community_name": "TestCase",
       "file_type": "code",
       "norm_label": ".test_password_can_be_updated()",
       "source_file": "tests/Feature/Settings/PasswordUpdateTest.php",
       "source_location": "L15"
-    },
-    {
-      "id": "tests_unit_exampletest_exampletest_test_that_true_is_true",
-      "label": ".test_that_true_is_true()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 122,
-      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
-      "file_type": "code",
-      "norm_label": ".test_that_true_is_true()",
-      "source_file": "tests/Unit/ExampleTest.php",
-      "source_location": "L12"
     },
     {
       "id": "tests_feature_auth_authenticationtest_authenticationtest_test_login_screen_can_be_rendered",
@@ -809,7 +797,7 @@
       "file_type": "code",
       "norm_label": ".test_every_referenced_landing_asset_exists()",
       "source_file": "tests/Feature/ResumePageTest.php",
-      "source_location": "L64"
+      "source_location": "L73"
     },
     {
       "id": "tests_feature_resumepagetest_resumepagetest_test_resume_page_does_not_expose_references",
@@ -821,7 +809,7 @@
       "file_type": "code",
       "norm_label": ".test_resume_page_does_not_expose_references()",
       "source_file": "tests/Feature/ResumePageTest.php",
-      "source_location": "L56"
+      "source_location": "L65"
     },
     {
       "id": "tests_feature_resumepagetest_resumepagetest_test_resume_page_links_back_home_and_to_pdf_download",
@@ -870,6 +858,18 @@
       "norm_label": ".test_resume_page_renders_header_and_contacts()",
       "source_file": "tests/Feature/ResumePageTest.php",
       "source_location": "L12"
+    },
+    {
+      "id": "tests_feature_resumepagetest_resumepagetest_test_resume_page_shows_professional_summary",
+      "label": ".test_resume_page_shows_professional_summary()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 126,
+      "community_name": "ResumePageTest",
+      "file_type": "code",
+      "norm_label": ".test_resume_page_shows_professional_summary()",
+      "source_file": "tests/Feature/ResumePageTest.php",
+      "source_location": "L57"
     },
     {
       "id": "database_factories_userfactory_closure_1",
@@ -973,7 +973,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 33,
-      "community_name": "TestCase",
+      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
       "file_type": "code",
       "norm_label": ".test_authenticated_users_can_visit_the_dashboard()",
       "source_file": "tests/Feature/DashboardTest.php",
@@ -985,11 +985,23 @@
       "_callable": true,
       "_origin": "ast",
       "community": 33,
-      "community_name": "TestCase",
+      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
       "file_type": "code",
       "norm_label": ".test_guests_are_redirected_to_the_login_page()",
       "source_file": "tests/Feature/DashboardTest.php",
       "source_location": "L13"
+    },
+    {
+      "id": "tests_unit_exampletest_exampletest_test_that_true_is_true",
+      "label": ".test_that_true_is_true()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 33,
+      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "file_type": "code",
+      "norm_label": ".test_that_true_is_true()",
+      "source_file": "tests/Unit/ExampleTest.php",
+      "source_location": "L12"
     },
     {
       "id": "bootstrap_app_closure_1",
@@ -1232,6 +1244,18 @@
       "source_location": "L12"
     },
     {
+      "id": "tests_feature_exampletest_exampletest_test_each_work_experience_pairs_a_timeline_line_with_its_details_container",
+      "label": ".test_each_work_experience_pairs_a_timeline_line_with_its_details_container()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "ExampleTest",
+      "file_type": "code",
+      "norm_label": ".test_each_work_experience_pairs_a_timeline_line_with_its_details_container()",
+      "source_file": "tests/Feature/ExampleTest.php",
+      "source_location": "L89"
+    },
+    {
       "id": "tests_feature_exampletest_exampletest_test_every_referenced_landing_asset_exists",
       "label": ".test_every_referenced_landing_asset_exists()",
       "_callable": true,
@@ -1241,7 +1265,7 @@
       "file_type": "code",
       "norm_label": ".test_every_referenced_landing_asset_exists()",
       "source_file": "tests/Feature/ExampleTest.php",
-      "source_location": "L104"
+      "source_location": "L118"
     },
     {
       "id": "tests_feature_exampletest_exampletest_test_intro_shows_photo_logo_and_social_links",
@@ -1313,7 +1337,7 @@
       "file_type": "code",
       "norm_label": ".test_tech_stack_lists_every_tool_in_grid_order()",
       "source_file": "tests/Feature/ExampleTest.php",
-      "source_location": "L90"
+      "source_location": "L104"
     },
     {
       "id": "tests_feature_exampletest_exampletest_test_work_experience_lists_roles_in_order",
@@ -3615,13 +3639,24 @@
       "source_location": "L14"
     },
     {
-      "id": "illuminate_foundation_testing_refreshdatabase",
-      "label": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "id": "illuminate_foundation_testing_testcase",
+      "label": "Illuminate\\Foundation\\Testing\\TestCase",
       "_origin": "ast",
       "community": 122,
-      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "community_name": "TestCase",
       "file_type": "code",
-      "norm_label": "illuminate\\foundation\\testing\\refreshdatabase",
+      "norm_label": "illuminate\\foundation\\testing\\testcase",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "illuminate_support_facades_hash",
+      "label": "Illuminate\\Support\\Facades\\Hash",
+      "_origin": "ast",
+      "community": 122,
+      "community_name": "TestCase",
+      "file_type": "code",
+      "norm_label": "illuminate\\support\\facades\\hash",
       "source_file": "",
       "source_location": ""
     },
@@ -3630,20 +3665,9 @@
       "label": "Livewire\\Volt\\Volt",
       "_origin": "ast",
       "community": 122,
-      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "community_name": "TestCase",
       "file_type": "code",
       "norm_label": "livewire\\volt\\volt",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "phpunit_framework_testcase",
-      "label": "PHPUnit\\Framework\\TestCase",
-      "_origin": "ast",
-      "community": 122,
-      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
-      "file_type": "code",
-      "norm_label": "phpunit\\framework\\testcase",
       "source_file": "",
       "source_location": ""
     },
@@ -3652,7 +3676,7 @@
       "label": "AuthenticationTest.php",
       "_origin": "ast",
       "community": 122,
-      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "community_name": "TestCase",
       "file_type": "code",
       "norm_label": "authenticationtest.php",
       "source_file": "tests/Feature/Auth/AuthenticationTest.php",
@@ -3663,7 +3687,7 @@
       "label": "PasswordConfirmationTest.php",
       "_origin": "ast",
       "community": 122,
-      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "community_name": "TestCase",
       "file_type": "code",
       "norm_label": "passwordconfirmationtest.php",
       "source_file": "tests/Feature/Auth/PasswordConfirmationTest.php",
@@ -3674,7 +3698,7 @@
       "label": "RegistrationTest.php",
       "_origin": "ast",
       "community": 122,
-      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "community_name": "TestCase",
       "file_type": "code",
       "norm_label": "registrationtest.php",
       "source_file": "tests/Feature/Auth/RegistrationTest.php",
@@ -3685,21 +3709,21 @@
       "label": "PasswordUpdateTest.php",
       "_origin": "ast",
       "community": 122,
-      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "community_name": "TestCase",
       "file_type": "code",
       "norm_label": "passwordupdatetest.php",
       "source_file": "tests/Feature/Settings/PasswordUpdateTest.php",
       "source_location": "L1"
     },
     {
-      "id": "tests_unit_exampletest",
-      "label": "Unit/ExampleTest.php",
+      "id": "tests_testcase",
+      "label": "TestCase.php",
       "_origin": "ast",
       "community": 122,
-      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "community_name": "TestCase",
       "file_type": "code",
-      "norm_label": "unit/exampletest.php",
-      "source_file": "tests/Unit/ExampleTest.php",
+      "norm_label": "testcase.php",
+      "source_file": "tests/TestCase.php",
       "source_location": "L1"
     },
     {
@@ -3820,17 +3844,6 @@
       "community_name": "UserFactory.php",
       "file_type": "code",
       "norm_label": "illuminate\\database\\eloquent\\factories\\factory",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "illuminate_support_facades_hash",
-      "label": "Illuminate\\Support\\Facades\\Hash",
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "UserFactory.php",
-      "file_type": "code",
-      "norm_label": "illuminate\\support\\facades\\hash",
       "source_file": "",
       "source_location": ""
     },
@@ -5011,13 +5024,24 @@
       "source_location": "L122"
     },
     {
-      "id": "illuminate_foundation_testing_testcase",
-      "label": "Illuminate\\Foundation\\Testing\\TestCase",
+      "id": "illuminate_foundation_testing_refreshdatabase",
+      "label": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
       "_origin": "ast",
       "community": 33,
-      "community_name": "TestCase",
+      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
       "file_type": "code",
-      "norm_label": "illuminate\\foundation\\testing\\testcase",
+      "norm_label": "illuminate\\foundation\\testing\\refreshdatabase",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "phpunit_framework_testcase",
+      "label": "PHPUnit\\Framework\\TestCase",
+      "_origin": "ast",
+      "community": 33,
+      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "file_type": "code",
+      "norm_label": "phpunit\\framework\\testcase",
       "source_file": "",
       "source_location": ""
     },
@@ -5026,21 +5050,21 @@
       "label": "DashboardTest.php",
       "_origin": "ast",
       "community": 33,
-      "community_name": "TestCase",
+      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
       "file_type": "code",
       "norm_label": "dashboardtest.php",
       "source_file": "tests/Feature/DashboardTest.php",
       "source_location": "L1"
     },
     {
-      "id": "tests_testcase",
-      "label": "TestCase.php",
+      "id": "tests_unit_exampletest",
+      "label": "Unit/ExampleTest.php",
       "_origin": "ast",
       "community": 33,
-      "community_name": "TestCase",
+      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
       "file_type": "code",
-      "norm_label": "testcase.php",
-      "source_file": "tests/TestCase.php",
+      "norm_label": "unit/exampletest.php",
+      "source_file": "tests/Unit/ExampleTest.php",
       "source_location": "L1"
     },
     {
@@ -17252,13 +17276,24 @@
     },
     {
       "source": "tests_feature_exampletest_exampletest",
-      "target": "tests_feature_exampletest_exampletest_test_every_referenced_landing_asset_exists",
+      "target": "tests_feature_exampletest_exampletest_test_tech_stack_lists_every_tool_in_grid_order",
       "relation": "method",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "tests/Feature/ExampleTest.php",
       "source_location": "L104",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_feature_exampletest_exampletest",
+      "target": "tests_feature_exampletest_exampletest_test_every_referenced_landing_asset_exists",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/Feature/ExampleTest.php",
+      "source_location": "L118",
       "weight": 1.0
     },
     {
@@ -17329,13 +17364,13 @@
     },
     {
       "source": "tests_feature_exampletest_exampletest",
-      "target": "tests_feature_exampletest_exampletest_test_tech_stack_lists_every_tool_in_grid_order",
+      "target": "tests_feature_exampletest_exampletest_test_each_work_experience_pairs_a_timeline_line_with_its_details_container",
       "relation": "method",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "tests/Feature/ExampleTest.php",
-      "source_location": "L90",
+      "source_location": "L89",
       "weight": 1.0
     },
     {
@@ -17384,13 +17419,24 @@
     },
     {
       "source": "tests_feature_resumepagetest_resumepagetest",
+      "target": "tests_feature_resumepagetest_resumepagetest_test_resume_page_shows_professional_summary",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/Feature/ResumePageTest.php",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_feature_resumepagetest_resumepagetest",
       "target": "tests_feature_resumepagetest_resumepagetest_test_resume_page_does_not_expose_references",
       "relation": "method",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "tests/Feature/ResumePageTest.php",
-      "source_location": "L56",
+      "source_location": "L65",
       "weight": 1.0
     },
     {
@@ -17401,7 +17447,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "tests/Feature/ResumePageTest.php",
-      "source_location": "L64",
+      "source_location": "L73",
       "weight": 1.0
     },
     {
@@ -21180,5 +21226,5 @@
       "source_file": ".cursor/skills/laravel-best-practices/rules/events-notifications.md"
     }
   ],
-  "built_at_commit": "6cbd8128566bbda02726950c46a84dfc117a8f3b"
+  "built_at_commit": "36fb3ad711f142c765194af6b174cd324d56c880"
 }

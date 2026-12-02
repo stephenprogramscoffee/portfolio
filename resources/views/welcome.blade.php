@@ -17,14 +17,12 @@
             'role' => 'Full Stack Developer',
             'summary' => 'Build internal mobile and web applications end-to-end with Laravel and React Native, including an AI-powered conversational reporting system and a gamified reporting app for physicians.',
             'period' => 'Apr 2024 - Present',
-            'line' => ['src' => 'landing/timeline-line-1.svg', 'width' => 147.746, 'height' => 9.98294, 'boxHeight' => 139.76],
         ],
         [
             'company' => 'Xchanged Inc.',
             'role' => 'Software Developer',
             'summary' => 'Delivered production systems for clients in Guam and Singapore across remittance, resort management, ordering, and medical records, using Laravel, React Native, and Vue.js.',
             'period' => 'Feb 2020 - Apr 2024',
-            'line' => ['src' => 'landing/timeline-line-2.svg', 'width' => 144.734, 'height' => 9.98294, 'boxHeight' => 136.748],
         ],
     ];
 
@@ -122,17 +120,19 @@
 
                 <ol class="mt-[22px] space-y-[22px]">
                     @foreach ($experiences as $experience)
-                        <li class="relative pl-[29px]">
-                            <div class="absolute top-[15px] left-[2px] flex w-[3.8px] items-center justify-center" style="height: {{ $experience['line']['boxHeight'] }}px" aria-hidden="true">
-                                <div class="flex-none rotate-[90.75deg]">
-                                    <img src="{{ asset($experience['line']['src']) }}" alt="" width="{{ $experience['line']['width'] }}" height="{{ $experience['line']['height'] }}" class="max-w-none">
-                                </div>
+                        <li class="flex gap-[21px]">
+                            <div class="flex w-2 shrink-0 flex-col items-center pt-[11px] pb-[7px]" data-timeline-line aria-hidden="true">
+                                <span class="size-2 shrink-0 rounded-full bg-white"></span>
+                                <span class="w-[1.5px] flex-1 bg-white"></span>
+                                <span class="size-2 shrink-0 rounded-full bg-white"></span>
                             </div>
 
-                            <h3 class="text-[24px] leading-[39px] font-bold">{{ $experience['company'] }}</h3>
-                            <p class="text-[18px] leading-[28px] font-semibold text-white">{{ $experience['role'] }}</p>
-                            <p class="mt-1 max-w-[681px] sm:text-justify text-[16px] leading-[28px] font-bold text-[#aaa]">{{ $experience['summary'] }}</p>
-                            <p class="mt-[11px] text-[16px] leading-[28px] font-semibold text-[#6ac548]">{{ $experience['period'] }}</p>
+                            <div class="min-w-0 flex-1" data-experience-details>
+                                <h3 class="text-[24px] leading-[39px] font-bold">{{ $experience['company'] }}</h3>
+                                <p class="text-[18px] leading-[28px] font-semibold text-white">{{ $experience['role'] }}</p>
+                                <p class="mt-1 max-w-[681px] sm:text-justify text-[16px] leading-[28px] font-bold text-[#aaa]">{{ $experience['summary'] }}</p>
+                                <p class="mt-[11px] text-[16px] leading-[28px] font-semibold text-[#6ac548]">{{ $experience['period'] }}</p>
+                            </div>
                         </li>
                     @endforeach
                 </ol>

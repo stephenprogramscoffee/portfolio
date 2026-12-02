@@ -83,8 +83,22 @@ class ExampleTest extends TestCase
             'Software Developer',
             'Feb 2020 - Apr 2024',
         ]);
-        $response->assertSee('landing/timeline-line-1.svg', false);
-        $response->assertSee('landing/timeline-line-2.svg', false);
+        $response->assertDontSee('landing/timeline-line-', false);
+    }
+
+    public function test_each_work_experience_pairs_a_timeline_line_with_its_details_container(): void
+    {
+        $html = $this->get('/')->getContent();
+
+        $this->assertSame(2, substr_count($html, 'data-timeline-line'));
+        $this->assertSame(2, substr_count($html, 'data-experience-details'));
+
+        foreach (['Bell-Kenz Pharma, Inc.', 'Xchanged Inc.'] as $company) {
+            $this->assertMatchesRegularExpression(
+                '#data-timeline-line[^>]*>(?:\s*<span[^>]*></span>){3}\s*</div>\s*<div[^>]*data-experience-details>\s*<h3[^>]*>'.preg_quote($company, '#').'</h3>#s',
+                $html,
+            );
+        }
     }
 
     public function test_tech_stack_lists_every_tool_in_grid_order(): void
